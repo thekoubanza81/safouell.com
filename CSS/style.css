@@ -1,0 +1,156 @@
+body
+{
+    font-family : Calibri, sans serif;
+    margin-top: 0px;
+    border-top-color: black;
+    border-top: 0px;
+    padding-top: 0px;
+    outline-color: black;
+}
+
+body nav
+{
+    background-color: black;
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+body nav h2
+{
+    color : white;
+    font-size : 12px;
+}
+
+body nav h2 ul
+{
+    float: right;
+    color: white;
+    list-style: none;
+    ddisplay: inline;
+}
+
+body nav span
+{
+    color : white;
+}
+
+body h3
+{
+    text-align: center;
+}
+
+body div p
+{
+    text-align: center;
+    text-decoration: bold;
+    size : 50px;
+}
+
+body div img
+{
+    height: 100%;
+    width: 100%;
+    margin: 0%;
+    padding: 0%;
+    border: 0%;
+}
+
+body div a
+{
+  text-decoration: none;
+  color: black;
+  text-align: center;
+  float: center;
+}
+a:link, a:visited
+{
+    color: black;
+    text-decoration: none;
+    background-color: transparent;
+    box-decoration-break: black;
+}
+
+a:active
+{
+    color: blueviolet;
+}
+
+a:visited
+{
+    color: black;
+    background-color: transparent;
+    text-decoration: none;
+
+body footer table tr .head
+{
+    font-weigth: bold;
+    border-space : 20px;
+    text-align: left;
+}
+
+/* Couleurs des liens */
+body footer ul
+a:link, a:visited
+{
+    color: black;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+a:active
+{
+    color: blueviolet;
+}
+
+a:visited
+{
+    color: black;
+    background-color: transparent;
+    text-decoration: none;
+
+a:hover
+{
+    color: black;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+body footer
+{
+    background-color: #a5a5a5;
+    color: black;
+}
+
+border footer span
+{
+    text-align: center;
+    text-decoration : none;
+}
+
+body footer div h5
+{
+    text-align: left;
+}
+
+body footer div div ul .aboutcln .partcln .shopcln .infocln
+{
+    list-style-type: none;
+    list-style: unlisted;
+}
+
+body footer class .social
+{
+    font-size: 80px;
+    width: 80px;
+    height: 80;
+}
+
+@media screen and (max-width: 380px)
+{
+    .container
+    {
+        background-color: powderblue;
+    }
+}
